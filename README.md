@@ -25,14 +25,13 @@ I design, build, and scale production web applications and distributed systems, 
 
 ## 🚀 What I've built
 
-| Project | What it does | Where |
-| :--- | :--- | :--- |
-| ⚖️ **Lead-distribution system** | Shares leads fairly, taken from concept to live traffic | Marketpal |
-| ⚙️ **Background job pipeline** | Processes heavy workloads asynchronously with Redis and BullMQ | Marketpal |
-| ☁️ **Auto-scaling infrastructure** | Runs backend services on DigitalOcean, cutting costs and absorbing load spikes | Marketpal |
-| 💬 **Real-time consulting platform** | Connects clients with experts through live chat, using React, Node.js, and WebSocket | Freelance |
-| 🌍 **Multilingual dashboards** | Serves enterprise users in Amharic and Oromiffa | Jedan Technologies |
-
+| Project | What I did |
+| :--- | :--- |
+| ⚖️&nbsp;**Lead‑distribution&nbsp;system**<br /><sub>Marketpal</sub> | **From concept to live traffic.**<br />Designed and built a system from scratch that shares leads fairly. |
+| ⚙️&nbsp;**Background&nbsp;job&nbsp;pipeline**<br /><sub>Marketpal</sub> | **Heavy work, handled in the background.**<br />Built asynchronous job processing with `Redis` and `BullMQ`. |
+| ☁️&nbsp;**Auto‑scaling&nbsp;infrastructure**<br /><sub>Marketpal</sub> | **Lower costs, ready for traffic spikes.**<br />Moved backend services to `DigitalOcean` and set up auto-scaling. |
+| 💬&nbsp;**Real‑time&nbsp;consulting&nbsp;platform**<br /><sub>Freelance</sub> | **Clients and experts, connected live.**<br />Built live chat, authentication and sessions with `React`, `Node.js` and `WebSocket`. |
+| 🌍&nbsp;**Multilingual&nbsp;dashboards**<br /><sub>Jedan Technologies</sub> | **Enterprise tools in local languages.**<br />Led the frontend architecture and shipped Amharic and Oromiffa with `i18n`. |
 ## 🛠️ Tech stack
 
 <div align="center">
