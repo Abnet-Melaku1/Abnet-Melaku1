@@ -1,47 +1,74 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Abnet Melaku
-====================================================================================================================================
+<div align="center">
 
-Software Developer | Data Science Enthusiast
----------------------------------
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0a0a,100:ff8a5b&text=Abnet%20Melaku&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full%20Stack%20and%20AI%20Engineer&descSize=20&descAlignY=58" alt="Abnet Melaku, Full Stack and AI Engineer" />
 
-Software developer with a proven problem solving ability , adapt in ever-changing and challenging environments and also focused on achieving high quality results in a given deadline.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF8A5B&center=true&vCenter=true&width=600&height=40&lines=Production+web+apps%2C+end+to+end;Queues%2C+background+jobs+and+autoscaling;LLM+features+and+RAG+in+real+products" alt="Production web apps, background jobs and autoscaling, LLM features and RAG" />
 
-* 🌍  I'm based in Addis Ababa,Ethiopia
-* ✉️  You can contact me at [dev.abnetmelaku@gmail.com](mailto:dev.abnetmelaku@gmail.com)
-* 🧠  I'm learning Next JS 15
+<br />
 
-### Skills
+<a href="https://www.abnetmelaku.com"><img src="https://img.shields.io/badge/Website-1f1f1f?style=for-the-badge" alt="Website" /></a>
+<a href="https://www.abnetmelaku.com/resume"><img src="https://img.shields.io/badge/Resume-1f1f1f?style=for-the-badge" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/abnet-melaku"><img src="https://img.shields.io/badge/LinkedIn-1f1f1f?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:dev.abnetmelaku@gmail.com"><img src="https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logo=gmail&logoColor=ff8a5b" alt="Email" /></a>
 
+</div>
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://chakra-ui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/chakra-colored.svg" width="36" height="36" alt="Chakra UI" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a>
-<a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a>
-<a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-<a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
+## 👋 About me
 
+I design, build, and scale production web applications and distributed systems, from the frontend to the cloud infrastructure behind it. I have 4 years of experience, and my focus is system design, performance, background job processing, and infrastructure scaling.
 
-### Socials
+- 💼 Senior Full Stack Engineer at **Marketpal**
+- 🎓 M.Sc. Computer Science student at **American College of Technology**
+- 🧑‍🏫 Mentored **30+ junior developers** and taught hands-on generative AI
+- 📍 Addis Ababa, Ethiopia, working remotely
+- 🤝 **Available for senior full-stack and AI work**
 
-<p align="left"> <a href="https://discord.com/users/_abnet" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.github.com/Abnet-Melaku1" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/abnet-melaku-6652b8242/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
+## 🚀 What I've built
 
-### Badges
+| Project | What it does | Where |
+| :--- | :--- | :--- |
+| ⚖️ **Lead-distribution system** | Shares leads fairly, taken from concept to live traffic | Marketpal |
+| ⚙️ **Background job pipeline** | Processes heavy workloads asynchronously with Redis and BullMQ | Marketpal |
+| ☁️ **Auto-scaling infrastructure** | Runs backend services on DigitalOcean, cutting costs and absorbing load spikes | Marketpal |
+| 💬 **Real-time consulting platform** | Connects clients with experts through live chat, using React, Node.js, and WebSocket | Freelance |
+| 🌍 **Multilingual dashboards** | Serves enterprise users in Amharic and Oromiffa | Jedan Technologies |
 
-<a href="https://github.com/Abnet-Melaku1" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abnet-Melaku1&langs_count=10&title_color=0891b2&text_color=a855f7&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## 🛠️ Tech stack
+
+<div align="center">
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,materialui,nodejs,express,nestjs,cs,dotnet,graphql,prisma,postgres,mongodb,redis,aws,docker,terraform,ansible,git,jest,vitest&perline=12" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, Material UI, Node.js, Express, NestJS, C#, .NET, GraphQL, Prisma, PostgreSQL, MongoDB, Redis, AWS, Docker, Terraform, Ansible, Git, Jest, Vitest" /></a>
+
+**Also:** BullMQ · DigitalOcean · REST APIs · Shadcn UI · i18n · CI/CD · PM2
+
+### 🤖 AI & LLM
+
+<img src="https://img.shields.io/badge/Claude-1f1f1f?style=for-the-badge&logo=claude&logoColor=ff8a5b" alt="Claude" />
+<img src="https://img.shields.io/badge/OpenAI-1f1f1f?style=for-the-badge" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Google_Gemini-1f1f1f?style=for-the-badge&logo=googlegemini&logoColor=ff8a5b" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/RAG-1f1f1f?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/Embeddings-1f1f1f?style=for-the-badge" alt="Embeddings" />
+<img src="https://img.shields.io/badge/Vector_Search-1f1f1f?style=for-the-badge" alt="Vector search" />
+
+</div>
+
+## ✍️ Field notes
+
+Short, opinionated takes from my work:
+
+- 🔁 Assume every background job will run twice
+- 📈 Before you autoscale, make your servers disposable
+- 🧪 Treat model output like user input
+- 🔤 What Amharic teaches you about i18n
+
+[**Read them all →**](https://www.abnetmelaku.com/notes)
+
+<div align="center">
+
+### Have something to build?
+
+[**Start a conversation**](https://www.abnetmelaku.com/contact) and I'll reply within a day.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0a0a0a,100:ff8a5b" alt="" />
+
+</div>
